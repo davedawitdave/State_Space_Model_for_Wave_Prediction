@@ -216,9 +216,7 @@ The time indexes 32 to 47 are forecast horizons 1 to 16. The right panel enlarge
 ## Limits
 
 - **Slow waves.** For ω below 0.10, rollout MSE is 0.288 and persistence is 0.232: repeating x[31] is better. Overall the rollout beats persistence on 166 of 200 sequences.
-- **One shared kernel.** A single sine of known ω obeys x[t+1] = 2 cos(ω) x[t] − x[t−1], but ω differs per sequence.
-- **Context from fitted filters** (training split only, rollout MSE): two weights 0.199, eight weights 0.0003, against 0.155 for the SSM. Eight weights are also one shared filter, so sharing is not the whole explanation. A straight line through x[30] and x[31] gives 1.48.
-- **Fixed retention and fixed memory.** The states forget at rates that never depend on the input, and 16 numbers cannot keep an unlimited past.
+- **Fixed retention and fixed memory.** 16 states cannot keep an unlimited past if it another complext  input target relationship.
 
 ## Other models
 
