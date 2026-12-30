@@ -1,4 +1,4 @@
-# Space State Model for Sine-wave Forcasting with a 16-hidden states
+# Space State Model for Sine-wave Forecasting with a 16-hidden states
 
 ## Intro about the project
 
@@ -197,7 +197,7 @@ The time indexes 32 to 47 are forecast horizons 1 to 16. The right panel enlarge
 
 ### Eigenvalues and eigenvectors
 
-Ā is diagonal, so its eigenvalues are the 16 retentions and its eigenvectors are the coordinate axes: with observed inputs the states do not mix, and only C combines them. During rollout the output is fed back and z = [h; x] follows
+Ā is diagonal, so its eigenvalues are the 16 retentions and its eigenvectors are the coordinate axes: with observed inputs the states do not mix, and only C combines them. 
 
 ### Training curves
 
